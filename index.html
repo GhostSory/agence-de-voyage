@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site d'atterrissage d'agence de voyage</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+            <div class="container">
+
+                <!-- Nom / Logo de l'agence -->
+                <a href="#home" class="navbar-brand">Airline Company</a>
+
+                <!-- Bouton burger (visible uniquement sur mobile) -->
+                <button class="navbar-toggler" 
+                data-bs-toggle="collapse"
+                data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Liens de navigation -->
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a href="#home" class="nav-link">Accueil</a></li>
+                        <li class="nav-item"><a href="#destinations" class="nav-link">Destinations</a></li>
+                        <li class="nav-item"><a href="#circuits" class="nav-link">Circuits</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+    <!-- FIN NAVBAR -->
+
+    <main>
+
+        <!-- ========== SECTION HERO ========== -->
+        <section id="home" class="d-flex align-items-center text-white text-center min-vh-100" style="background-image: url(images/bg-img.webp); background-size: cover; background-position: center;">
+            <div class="container">
+                <!-- Titre principal -->
+                <h1 class="display-4 fw-bold">Bienvenu à Airline Company</h1>
+                <!-- Sous-titre -->
+                <p class="lead mb-4">Découvrez nos destinations exceptionnelles et nos circuits touristiques inoubliables.</p>
+                <!-- Bouton d'appel à l'action -->
+                <a href="#destinations" class="btn btn-warning btn-lg rounded-pill">En savoir plus</a>
+            </div>
+        </section>
+        <!-- FIN SECTION HERO -->
+
+        <!-- ========== SECTION DESTINATIONS ========== -->
+        <section id="destinations" class="py-5">
+            <div class="container">
+                <!-- Titre et description -->
+                <h2 class="text-center mb-2">Nos Destinations</h2>
+                <p class="text-center text-muted mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur necessitatibus dolorum doloribus nobis in culpa quam amet praesentium, eum sint sed saepe nulla, dignissimos blanditiis reiciendis, nesciunt ut quia sequi!</p>
+
+                <!-- Grille des destinations -->
+                <div class="row g-4">
+
+                    <!-- Carte destination 1 : Paris -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/paris.webp" class="card-img-top" alt="Paris, France">
+                            <div class="card-body">
+                                <h5 class="card-title">Paris, France</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, ipsum tenetur veniam quod explicabo excepturi dolores quasi. Doloremque reprehenderit sint accusamus ad officiis autem dolorum. Excepturi necessitatibus atque tempora velit.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carte destination 2 : New York -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/new_york2.webp" class="card-img-top" alt="New York, États-Unis">
+                            <div class="card-body">
+                                <h5 class="card-title">New York, États-Unis</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo dicta vero dolor ipsum, assumenda ex eligendi, corrupti consequuntur nisi culpa eum voluptates aut earum sapiente suscipit. Ullam odio sit facilis!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carte destination 3 : Londres -->
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/londre2.webp" class="card-img-top" alt="Londres, Royaume-Uni">
+                            <div class="card-body">
+                                <h5 class="card-title">Londres, Royaume-Uni</h5>
+                                <p class="card-text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sunt recusandae molestiae dolore, commodi id magni dolores vitae laborum porro amet iusto quas nemo nihil sequi ipsa eum atque veniam exercitationem.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- FIN Grille des destinations -->
+
+            </div>
+        </section>
+        <!-- FIN SECTION DESTINATIONS -->
+
+        <!-- ========== SECTION CIRCUITS (ACCORDÉON) ========== -->
+        <section id="circuits" class="py-5">
+            <div class="container">
+                <!-- Titre et description -->
+                <h2 class="text-center mb-2">Nos Circuits</h2>
+                <p class="text-center text-muted mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur necessitatibus dolorum doloribus nobis in culpa quam amet praesentium, eum sint sed saepe nulla, dignissimos blanditiis reiciendis, nesciunt ut quia sequi!</p>
+
+                <!-- Accordéon des voyages -->
+                <div class="accordion" id="accordionVoyages">
+
+                    <!-- Panneau 1 : Europe (ouvert par défaut) -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUn">
+                                Circuit en Europe
+                            </button>
+                        </h2>
+                        <div id="collapseUn" class="accordion-collapse collapse show" data-bs-parent="#accordionVoyages">
+                            <div class="accordion-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, magnam. Voluptas, voluptate! Doloribus, magnam. Voluptas, voluptate! Doloribus, magnam.</p>
+                                <a href="#" class="btn btn-primary">Voir les détails</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panneau 2 : Amérique -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDeux">
+                                Circuit en Amérique
+                            </button>
+                        </h2>
+                        <div id="collapseDeux" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+                            <div class="accordion-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, magnam. Voluptas, voluptate! Doloribus, magnam. Voluptas, voluptate! Doloribus, magnam.</p>
+                                <a href="#" class="btn btn-primary">Voir les détails</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panneau 3 : Afrique -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTrois">
+                                Circuit en Afrique
+                            </button>
+                        </h2>
+                        <div id="collapseTrois" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+                            <div class="accordion-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate! Doloribus, magnam. Voluptas, voluptate! Doloribus, magnam. Voluptas, voluptate! Doloribus, magnam.</p>
+                                <a href="#" class="btn btn-primary">Voir les détails</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- FIN Accordéon -->
+
+            </div>
+        </section>
+        <!-- FIN SECTION CIRCUITS -->
+
+        <!-- ========== SECTION CONTACT ========== -->
+        <section id="contact" class="py-5 bg-light">
+            <div class="container">
+                <!-- Titre et description -->
+                <h2 class="text-center mb-2">Contactez-nous</h2>
+                <p class="text-center text-muted mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur necessitatibus dolorum doloribus nobis in culpa quam amet praesentium, eum sint sed saepe nulla, dignissimos blanditiis reiciendis, nesciunt ut quia sequi!</p>
+
+                <!-- Formulaire centré -->
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <form>
+
+                            <!-- Champ Nom -->
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nom</label>
+                                <input type="text" class="form-control" id="name" placeholder="Votre nom complet">
+                            </div>
+
+                            <!-- Champ Email -->
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="Votre adresse email">
+                            </div>
+
+                            <!-- Champ Destination d'intérêt -->
+                            <div class="mb-3">
+                                <label for="destination" class="form-label">Destination d'intérêt</label>
+                                <select class="form-select" id="destination">
+                                    <option value="" disabled selected>Choisissez une destination</option>
+                                    <option value="paris">Paris, France</option>
+                                    <option value="new_york">New York, États-Unis</option>
+                                    <option value="londres">Londres, Royaume-Uni</option>
+                                </select>
+                            </div>
+
+                            <!-- Champ Message -->
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Votre message"></textarea>
+                            </div>
+
+                            <!-- Bouton de soumission -->
+                            <button type="submit" class="btn btn-dark w-100 rounded-pill">Envoyer</button>
+
+                        </form>
+                    </div>
+                </div>
+                <!-- FIN Formulaire -->
+
+            </div>
+        </section>
+        <!-- FIN SECTION CONTACT -->
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Colonne copyright -->
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2026 Airline Company. Tous droits réservés.</p>
+                </div>
+
+                <!-- Colonne réseaux sociaux -->
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white text-decoration-none me-3">
+                        <i class="ri-facebook-circle-fill"></i> Facebook
+                    </a>
+                    <a href="#" class="text-white text-decoration-none me-3">
+                        <i class="ri-twitter-line"></i> Twitter
+                    </a>
+                    <a href="#" class="text-white text-decoration-none me-3">
+                        <i class="ri-instagram-line"></i> Instagram
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <!-- FIN FOOTER -->
+
+
+</body>
+</html>
